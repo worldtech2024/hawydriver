@@ -1,4 +1,4 @@
-package com.example.hwee_tawseel_driver
+package com.mohamedhanafymahmoud.hawydriver
 
 import io.flutter.embedding.android.FlutterActivity
 

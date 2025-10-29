@@ -278,7 +278,7 @@ class ProfileView extends StatelessWidget {
                       ],
                     ),
                   ),
-                );
+          );
         }
       }
     });
